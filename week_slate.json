@@ -1,11 +1,297 @@
 {
- "start": "2026-12-17",
- "end": "2026-12-23",
- "generated_at": "2026-12-17T13:14:28+00:00",
- "n": 0,
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "generated_at": "2026-12-21T15:48:25+00:00",
+ "n": 5,
  "unrated": 0,
- "competitions": [],
- "n_anchored": 0,
- "matches": [],
+ "competitions": [
+  "England Premier League",
+  "Portugal Primeira Liga",
+  "Spain La Liga",
+  "Turkey Super Lig"
+ ],
+ "n_anchored": 5,
+ "matches": [
+  {
+   "date": "2026-12-21",
+   "kickoff": "17:00",
+   "comp": "Turkey Super Lig",
+   "kind": "domestic",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "source": "engine",
+   "elo": [
+    1690,
+    1526
+   ],
+   "rating_weight": 1.0,
+   "stale_days": 21,
+   "model": [
+    0.675,
+    0.2,
+    0.125
+   ],
+   "market": [
+    0.639,
+    0.21,
+    0.151
+   ],
+   "final": [
+    0.641,
+    0.209,
+    0.15
+   ],
+   "over25": 0.508,
+   "xg": [
+    2.01,
+    0.71
+   ],
+   "scores": [
+    {
+     "score": "2-0",
+     "prob": 0.126
+    },
+    {
+     "score": "1-0",
+     "prob": 0.122
+    },
+    {
+     "score": "1-1",
+     "prob": 0.099
+    }
+   ],
+   "cards": 4.5,
+   "anchored": true,
+   "pick": "HOME",
+   "dc": "1X",
+   "dc_prob": 0.85,
+   "dc_tier": "high",
+   "top_score": "2-0"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff": "18:45",
+   "comp": "Portugal Primeira Liga",
+   "kind": "domestic",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "source": "engine",
+   "elo": [
+    1464,
+    1848
+   ],
+   "rating_weight": 1.0,
+   "stale_days": 21,
+   "model": [
+    0.076,
+    0.129,
+    0.795
+   ],
+   "market": [
+    0.049,
+    0.109,
+    0.842
+   ],
+   "final": [
+    0.05,
+    0.11,
+    0.84
+   ],
+   "over25": 0.675,
+   "xg": [
+    0.74,
+    2.63
+   ],
+   "scores": [
+    {
+     "score": "0-2",
+     "prob": 0.13
+    },
+    {
+     "score": "0-3",
+     "prob": 0.114
+    },
+    {
+     "score": "1-2",
+     "prob": 0.095
+    }
+   ],
+   "cards": 4.0,
+   "anchored": true,
+   "pick": "AWAY",
+   "dc": "X2",
+   "dc_prob": 0.95,
+   "dc_tier": "high",
+   "top_score": "0-2"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff": "20:00",
+   "comp": "England Premier League",
+   "kind": "domestic",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "source": "engine",
+   "elo": [
+    1688,
+    1700
+   ],
+   "rating_weight": 1.0,
+   "stale_days": 0,
+   "model": [
+    0.427,
+    0.267,
+    0.306
+   ],
+   "market": [
+    0.473,
+    0.249,
+    0.278
+   ],
+   "final": [
+    0.471,
+    0.25,
+    0.28
+   ],
+   "over25": 0.531,
+   "xg": [
+    1.64,
+    1.16
+   ],
+   "scores": [
+    {
+     "score": "1-1",
+     "prob": 0.118
+    },
+    {
+     "score": "2-1",
+     "prob": 0.093
+    },
+    {
+     "score": "1-0",
+     "prob": 0.093
+    }
+   ],
+   "cards": 4.2,
+   "anchored": true,
+   "pick": "HOME",
+   "dc": "12",
+   "dc_prob": 0.751,
+   "dc_tier": "medium",
+   "top_score": "1-1"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff": "20:00",
+   "comp": "Spain La Liga",
+   "kind": "domestic",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "source": "engine",
+   "elo": [
+    1539,
+    1648
+   ],
+   "rating_weight": 1.0,
+   "stale_days": 21,
+   "model": [
+    0.306,
+    0.283,
+    0.411
+   ],
+   "market": [
+    0.495,
+    0.249,
+    0.256
+   ],
+   "final": [
+    0.485,
+    0.252,
+    0.263
+   ],
+   "over25": 0.511,
+   "xg": [
+    1.22,
+    1.49
+   ],
+   "scores": [
+    {
+     "score": "1-0",
+     "prob": 0.12
+    },
+    {
+     "score": "1-1",
+     "prob": 0.12
+    },
+    {
+     "score": "2-1",
+     "prob": 0.117
+    }
+   ],
+   "cards": 4.4,
+   "anchored": true,
+   "pick": "HOME",
+   "dc": "12",
+   "dc_prob": 0.748,
+   "dc_tier": "medium",
+   "top_score": "1-0"
+  },
+  {
+   "date": "2026-12-21",
+   "kickoff": "20:45",
+   "comp": "Portugal Primeira Liga",
+   "kind": "domestic",
+   "home": "Famalicao",
+   "away": "Porto",
+   "source": "engine",
+   "elo": [
+    1585,
+    1859
+   ],
+   "rating_weight": 1.0,
+   "stale_days": 21,
+   "model": [
+    0.147,
+    0.222,
+    0.631
+   ],
+   "market": [
+    0.143,
+    0.215,
+    0.642
+   ],
+   "final": [
+    0.143,
+    0.215,
+    0.641
+   ],
+   "over25": 0.48,
+   "xg": [
+    0.69,
+    1.91
+   ],
+   "scores": [
+    {
+     "score": "0-1",
+     "prob": 0.134
+    },
+    {
+     "score": "0-2",
+     "prob": 0.132
+    },
+    {
+     "score": "1-1",
+     "prob": 0.101
+    }
+   ],
+   "cards": 5.2,
+   "anchored": true,
+   "pick": "AWAY",
+   "dc": "X2",
+   "dc_prob": 0.856,
+   "dc_tier": "high",
+   "top_score": "0-1"
+  }
+ ],
  "unrated_list": []
 }
